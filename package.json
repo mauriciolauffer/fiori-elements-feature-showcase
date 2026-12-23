@@ -9,7 +9,7 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
-    "@sap/cds": "^5.4.6",
+    "@sap/cds": "^10.2.3",
     "content-disposition": "^0.5.3",
     "express": "^4"
   },
